@@ -1,0 +1,32 @@
+{
+  "chassis": [
+    {
+      "id": "KABIN-A",
+      "name": "Kabin-A",
+      "location": "Fabrika Zemin Kat",
+      "slots": [
+        {
+          "id": "SLOT-1",
+          "module_name": "24-Port Production",
+          "ports": [
+            {
+              "port_no": 1,
+              "vlan_id": 10,
+              "endpoint": { "device_name": "PLC-1", "ip": "192.168.10.11" }
+            },
+            {
+              "port_no": 2,
+              "vlan_id": 20,
+              "endpoint": { "device_name": "PC-Admin", "ip": "192.168.20.5" }
+            },
+            {
+              "port_no": 3,
+              "vlan_id": 30,
+              "endpoint": { "device_name": "CNC-05", "ip": "192.168.30.15" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
